@@ -1,0 +1,161 @@
+{
+  "book_id": "the-boomerang-of-guilt",
+  "title": "The Boomerang of Guilt",
+  "tagline": "A son unravels his family's colonial past, discovering that love and history are both inherited diseases.",
+  "target_words": 70000,
+  "actual_words": 66985,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Inherited Colonial Trauma",
+    "Love as a Terminal Condition",
+    "Satire of Postcolonial Development",
+    "The Archaeology of Family Secrets",
+    "Mortality in a Landscape of Erasure"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Delivery",
+      "words": 2800
+    },
+    {
+      "ch": 2,
+      "title": "The Syce's Story",
+      "words": 2750
+    },
+    {
+      "ch": 3,
+      "title": "Mrs. Chua's Ledger",
+      "words": 2700
+    },
+    {
+      "ch": 4,
+      "title": "Fraser's Hill, 1938",
+      "words": 2900
+    },
+    {
+      "ch": 5,
+      "title": "The Pharmaceutical Ghosts",
+      "words": 2600
+    },
+    {
+      "ch": 6,
+      "title": "Auction of Irrelevance",
+      "words": 2850
+    },
+    {
+      "ch": 7,
+      "title": "The Singapore Failure",
+      "words": 2750
+    },
+    {
+      "ch": 8,
+      "title": "Bones Under Elysian Towers",
+      "words": 2950
+    },
+    {
+      "ch": 9,
+      "title": "Edith's Letters",
+      "words": 3100
+    },
+    {
+      "ch": 10,
+      "title": "The Spittoon Collection",
+      "words": 2650
+    },
+    {
+      "ch": 11,
+      "title": "Monsoon Confessions",
+      "words": 2800
+    },
+    {
+      "ch": 12,
+      "title": "The Museum's Return Policy",
+      "words": 2700
+    },
+    {
+      "ch": 13,
+      "title": "A Ride in the Mist",
+      "words": 2900
+    },
+    {
+      "ch": 14,
+      "title": "The Widow's Constitution",
+      "words": 2600
+    },
+    {
+      "ch": 15,
+      "title": "Diagnosis: Nostalgia",
+      "words": 2750
+    },
+    {
+      "ch": 16,
+      "title": "The Brisbane Dentistry Degree",
+      "words": 2550
+    },
+    {
+      "ch": 17,
+      "title": "Penance in Porcelain",
+      "words": 2850
+    },
+    {
+      "ch": 18,
+      "title": "The Last Rubber Tree",
+      "words": 3000
+    },
+    {
+      "ch": 19,
+      "title": "Liang's Ledger",
+      "words": 2700
+    },
+    {
+      "ch": 20,
+      "title": "The Unwanted Gift",
+      "words": 2650
+    },
+    {
+      "ch": 21,
+      "title": "Serene Views of the Cemetery",
+      "words": 2950
+    },
+    {
+      "ch": 22,
+      "title": "The Final Import",
+      "words": 3100
+    },
+    {
+      "ch": 23,
+      "title": "Drip. Drip. Drip.",
+      "words": 2800
+    },
+    {
+      "ch": 24,
+      "title": "Morning Ride",
+      "words": 2750
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a letter from Edith Willoughby to the syce, fifty years after the painting, found tucked behind the frame.",
+      "Compose Mrs. Chua's 'Constitutional Log'—her daily diary entries cataloging the neighborhood's decay and moral failings.",
+      "Script a dialogue between the ghost of Liang's mother and the developer of 'Elysian Towers,' debating the value of memory vs. progress.",
+      "Describe a tour guide's spiel for the 'serene cemetery views' at Elysian Towers, satirizing the commodification of history."
+    ],
+    "technical": [
+      "Build a 'Decay Engine'—a text generator that slowly degrades a pristine colonial document with water stains, termite holes, and fading ink.",
+      "Create an interactive map of the novel's setting, where clicking on locations (the bungalow, the cemetery, the new condo) reveals layered histories from different eras."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Kazuo Ishiguro (for the quiet, devastating excavation of memory and regret)",
+      "Salman Rushdie (for the satirical, magical-realist take on postcolonial identity)",
+      "Han Kang (for the visceral, bodily meditation on love and mortality as haunting forces)",
+      "Patricia Lockwood (for the razor-sharp, metaphor-driven prose that finds the absurd in the profound)"
+    ]
+  },
+  "cover_prompt": "A young man, his face etched with both determination and dread, carefully excavates the fragile, yellowed pages of a colonial-era ledger from the dry, red earth of a construction site, his hands stained with dust and ink, [Detailed Scene & Context: the skeletal rebar of a half-built luxury hotel towers in the hazy background, a stark symbol of erasure and new colonialism, while ghostly, semi-transparent images of his ancestors—a stern plantation owner and a weary laborer—overlay the scene like unresolved memories], [Artistic Style & Medium: in the atmospheric, emotionally charged style of Lynette Yiadom-Boakye's portraiture blended with the textured, archival collage work of Wangechi Mutu, rendered in mixed media with oil paint and fragmented photographic transfers], [Composition & Camera: book cover framing, a centered and intimate composition with a shallow depth of field focusing on the ledger and his hands, shot from a low, dramatic angle looking up at the conflicted protagonist], [Lighting & Color Palette: dramatic chiaroscuro lighting with a single, harsh tropical sunbeam cutting through the dust, color palette of feverish terracotta, sickly colonial cream, faded indigo, and splashes of ominous, biological crimson], masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
